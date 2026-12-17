@@ -26,7 +26,4 @@ jobs:
       - name: Linux Demo Output
         run : |
           echo Output from Linux
-          echo This is Ubuntu
-
-
-          
+          echo This is Ubuntu  
