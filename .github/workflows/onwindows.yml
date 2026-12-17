@@ -1,0 +1,19 @@
+name: Windows CI Srcipt
+
+on:
+  push:
+
+jobs:
+  FileHandling:
+    runs-on: windows-latest
+
+    steps:
+      - name: File Handling Demo
+        shell: cmd
+        run: |
+          echo Hello, World!
+          echo. data.txt
+          echo Hello > data.txt
+          type data.txt
+          echo How are you. >> data.txt
+          type data.txt
