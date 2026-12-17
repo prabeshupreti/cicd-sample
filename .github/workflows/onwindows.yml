@@ -17,3 +17,15 @@ jobs:
           type data.txt
           echo How are you. >> data.txt
           type data.txt
+
+  Linux-Test:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Linux Demo Output
+        run : |
+          echo Output from Linux
+          echo This is Ubuntu
+
+
+          
