@@ -19,6 +19,7 @@ jobs:
           type data.txt
 
   Linux-Test:
+    needs: FileHandling
     runs-on: ubuntu-latest
     
     steps:
